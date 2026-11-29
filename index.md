@@ -28,7 +28,7 @@ This command creates the folder and directs us into the newly created folder. He
 
 `nano index.html`
 
-![Index](6index.html.png)
+![Index](6Index.html.png)
 
 ## Dockerfile
 Now we need to prepare our recipe that tells Chef Docker how to build our container image. It reads and executes the instructions step by step.
