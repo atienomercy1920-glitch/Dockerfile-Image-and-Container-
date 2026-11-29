@@ -43,10 +43,7 @@ As we are creating this file, there are a few key commands that we employ.
 
 The `FROM` command defines the foundation that our image is built on. It is the starting template/pre-made setup on which we build on.
 `COPY` moves files from my laptop to the container.
-`EXPOSE` then tells Docker which network port my app listens on while inside the container. Since our protocol is http, natively our port will be port 80. This is not the local host port, since, remember, the container is an isolated process within my environment.💡
-
-Thus, my specifications relate to my container.
-
+`EXPOSE` documents which network port my app listens on inside the container.-essentially informational rather than actual port opening- Since our protocol is http, natively our port will be port 80. This is not the local host port, since, remember, the container is an isolated process within my environment.💡
 
 ## Docker image
 
